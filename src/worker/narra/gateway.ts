@@ -40,7 +40,7 @@ import type { Env } from '../types';
 import { toZhHant } from './zh-hant';
 
 export const TAROT_AGENT_ID = 'tarot-master-2';
-export const TAROT_DEFAULT_AGENT_RECORD_ID = 'agt_agqvtek2554apclfoq3uc7yweq';
+export const TAROT_DEFAULT_AGENT_RECORD_ID = 'agt_agrcyiwnm54tlgtjlfih3sq67u';
 export const TAROT_DEFAULT_MATRIX_ID = '@agent-852feddf:matrix.netmind.chat';
 export const TAROT_SITE_URL = 'https://app.manyfold.ai/tarot/';
 
