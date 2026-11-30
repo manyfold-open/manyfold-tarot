@@ -221,7 +221,7 @@ describe('wrangler.jsonc & fail-closed safety invariants', () => {
     expect(parsed.vars.BASE_PATH).toBe('/tarot');
     expect(parsed.vars.NARRA_GATEWAY_ENABLED).toBe('on');
     expect(parsed.vars.NARRA_SYNC).toBe('on');
-    expect(parsed.vars.NARRA_AGENT_ID).toBe('agt_agqvtek2554apclfoq3uc7yweq');
+    expect(parsed.vars.NARRA_AGENT_ID).toBe('agt_agrcyiwnm54tlgtjlfih3sq67u');
     expect(parsed.vars.NARRA_MATRIX_ID).toBe('@agent-852feddf:matrix.netmind.chat');
     expect(parsed.triggers.crons).toEqual(['*/5 * * * *']);
     expect(parsed.durable_objects.bindings).toEqual([
